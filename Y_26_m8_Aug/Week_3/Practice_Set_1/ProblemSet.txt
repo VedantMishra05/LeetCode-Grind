@@ -1,0 +1,33 @@
+Basic Traversal
+
+1. Find the maximum element. ( done )
+2. Find the minimum element. ( done )
+3. Calculate the sum of all elements. ( done )
+4. Count positive, negative, and zero elements. ( done )
+5. Reverse an array. ( done )
+6. Find the first element satisfying a condition. ( done )
+7. Find the second largest element. ( done )
+8. Check whether an array is sorted. ( done )
+9. Move all zeroes to the end. ( done )
+10. Replace every element according to a given rule. ( done )
+
+Frequency Counting
+
+11. Count frequency of every element. ( done )
+12. Find the first duplicate. ( done )
+13. Find the first non-repeating element. ( done )
+14. Find the element with maximum frequency. ( done )
+15. Check whether two arrays contain the same elements with the same frequencies. ( done )
+16. Find all elements occurring more than once. ( done )
+17. Find the majority element. ( done )
+18. Find elements occurring exactly twice. ( done )
+19. Find the intersection of two arrays using frequencies.
+20. Find whether an array contains an element whose frequency is greater than n / 2.
+
+Pattern-Mixing Problems
+
+21. Two Sum — first understand the brute-force approach, then frequency/HashMap optimization.
+22. Contains Duplicate.
+23. Valid Anagram.
+24. Majority Element.
+25. Top-level frequency-based array problem where the frequency structure itself becomes the main data structure.
